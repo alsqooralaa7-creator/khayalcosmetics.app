@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" formatted="false">&quot;خيال كوزمتكس ـ KHAYAL 💞 Cosmetics&quot;</string>
+    <string name="title_activity_main" formatted="false">&quot;خيال كوزمتكس ـ KHAYAL 💞 Cosmetics&quot;</string>
+    <string name="package_name">com.example.portal.app263066788929477</string>
+    <string name="custom_url_scheme">com.example.portal.app263066788929477</string>
+</resources>

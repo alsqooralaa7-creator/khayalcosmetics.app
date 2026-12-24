@@ -1,0 +1,16 @@
+{
+	"appId": "com.example.portal.app263066788929477",
+	"appName": "خيال كوزمتكس ـ KHAYAL 💞 Cosmetics",
+	"webDir": "www",
+	"server": {
+		"url": "https://www.jotform.com/app/263066788929477?portalMobileExport=android",
+		"cleartext": false,
+		"allowNavigation": [
+			"www.jotform.com"
+		]
+	},
+	"includePlugins": [
+		"@capacitor/app",
+		"@capacitor/device"
+	]
+}
